@@ -6,6 +6,7 @@
   "scripts": {
     "build": "babel src --out-dir build",
     "start": "npm run build && node build/index.js",
+    "start:mcp": "npm run build && node build/index-mcp.js",
     "lint": "eslint src/ tests/",
     "lint:fix": "eslint src/ tests/ --fix",
     "test": "jest"
@@ -28,6 +29,8 @@
     "jest": "^30.0.5"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
   }
 }
