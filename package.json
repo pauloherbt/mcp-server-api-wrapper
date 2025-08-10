@@ -1,0 +1,33 @@
+{
+  "name": "ddd-api-template-ts",
+  "version": "1.0.0",
+  "description": "DDD template to build modularized projects",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "babel src --out-dir build",
+    "start": "npm run build && node build/index.js",
+    "lint": "eslint src/ tests/",
+    "lint:fix": "eslint src/ tests/ --fix",
+    "test": "jest"
+  },
+  "keywords": [
+    "ddd",
+    "template",
+    "typescript"
+  ],
+  "author": "Paulo Herbert (peaga)",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^7.28.0",
+    "@babel/core": "^7.28.0",
+    "@babel/eslint-parser": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@eslint/js": "^9.33.0",
+    "babel-jest": "^30.0.5",
+    "eslint": "^9.33.0",
+    "jest": "^30.0.5"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
